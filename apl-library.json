@@ -1,0 +1,20 @@
+{
+  "name": "pgeocode",
+  "package": "pgeocode",
+  "version": "1.0.0",
+  "title": "مكتبة pgeocode — مكتبة pgeocode للغة APL للغة APL",
+  "description": "مكتبة pgeocode للغة APL. كلمات عربية للغة APL تلف حزمة pgeocode.",
+  "entry": "pgeocode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pgeocode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pgeocode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pgeocode"
+}
