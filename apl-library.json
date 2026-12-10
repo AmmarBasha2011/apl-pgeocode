@@ -3,7 +3,7 @@
  "package": "pgeocode",
  "version": "1.0.0",
  "title": "مكتبة pgeocode للغة APL",
- "description": "مكتبة pgeocode للغة APL. كلمات عربية للغة APL تلف حزمة pgeocode.",
+ "description": "تحويل الرموز البريدية إلى إحداثيات بأسماء عربية: المسافات والاستعلام.",
  "entry": "pgeocode_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
